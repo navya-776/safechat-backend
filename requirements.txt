@@ -1,0 +1,30 @@
+Django>=4.2.0,<5.0.0
+djangorestframework>=3.14.0
+django-cors-headers>=4.0.0
+channels>=4.0.0
+channels-redis>=4.0.0
+daphne>=4.0.0
+Pillow>=10.0.0
+python-dotenv>=1.0.0
+
+# OpenAI for content moderation
+openai>=1.0.0
+
+# Optional: For transformer-based AI detection
+# transformers>=4.30.0
+# torch>=2.0.0
+
+# Optional: For Redis (production)
+# redis>=4.5.0
+
+# Optional: For PostgreSQL
+psycopg2-binary>=2.9.0
+dj-database-url>=2.1.0
+
+# HTTP Requests
+requests>=2.31.0
+
+# Server (Windows)
+waitress>=2.1.2
+# Server (Production/Linux)
+gunicorn>=20.1.0
